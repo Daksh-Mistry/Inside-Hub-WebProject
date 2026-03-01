@@ -1,0 +1,19 @@
+myproject/
+├── app/
+│   ├── __init__.py          # initializes Flask app
+│   ├── routes.py             # URL routes
+│   ├── models.py              # database models
+│   ├── forms.py               # (optional) web forms
+│   ├── templates/             # HTML files (Jinja2)
+│   │   ├── base.html
+│   │   ├── index.html
+│   │   └── ...
+│   ├── static/                # CSS, JS, images
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── images/
+├── venv/                      # virtual environment
+├── config.py                  # configuration
+├── run.py                      # entry point to start the app
+├── requirements.txt           # dependencies
+└── .gitignore
